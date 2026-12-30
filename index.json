@@ -11,7 +11,8 @@
       "asset": "a2a-p3-g432.npz",
       "bytes": 455612,
       "sha256": "6b3a21b39f85bc9aaf7e77c84272b7d4784bcb4b5fa3ff9125c45fb12ffc20ca",
-      "league": "reaper-2"
+      "league": "reaper-2",
+      "display_name": "3w局收割者随机开"
     },
     {
       "schema": "bpb.weight.v1",
@@ -23,7 +24,8 @@
       "asset": "a2a-p3-g332.npz",
       "bytes": 455612,
       "sha256": "86ec9cda4a4a71d4898994084ea04458597dd5f87a86c2632c1e1753413a45ad",
-      "league": "reaper-1"
+      "league": "reaper-1",
+      "display_name": "收割者遗物箱开"
     }
   ]
 }
