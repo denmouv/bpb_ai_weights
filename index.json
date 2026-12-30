@@ -1,0 +1,29 @@
+{
+  "schema": "bpb.weight-index.v1",
+  "releases": [
+    {
+      "schema": "bpb.weight.v1",
+      "name": "A2A P3",
+      "version": "432.0.0",
+      "generation": 432,
+      "model": "A2A-P3",
+      "author": "denmouv",
+      "asset": "a2a-p3-g432.npz",
+      "bytes": 455612,
+      "sha256": "6b3a21b39f85bc9aaf7e77c84272b7d4784bcb4b5fa3ff9125c45fb12ffc20ca",
+      "league": "reaper-2"
+    },
+    {
+      "schema": "bpb.weight.v1",
+      "name": "A2A P3",
+      "version": "332.0.0",
+      "generation": 332,
+      "model": "A2A-P3",
+      "author": "denmouv",
+      "asset": "a2a-p3-g332.npz",
+      "bytes": 455612,
+      "sha256": "86ec9cda4a4a71d4898994084ea04458597dd5f87a86c2632c1e1753413a45ad",
+      "league": "reaper-1"
+    }
+  ]
+}
